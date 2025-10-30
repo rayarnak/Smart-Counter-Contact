@@ -1,6 +1,7 @@
 Here is a comprehensive README for the **`SimpleCounter`** smart contract.
 
-<img width="1916" height="1025" alt="Screenshot 2025-10-29 135233" src="https://github.com/user-attachments/assets/2cd98d9c-46b4-4dfe-a175-2e012ee44bdf" />
+<img width="1878" height="913" alt="Screenshot 2025-10-30 121929" src="https://github.com/user-attachments/assets/4d58b9bd-3532-40ac-a90a-402a916053a4" />
+
 
 
 ## 📄 README: SimpleCounter Smart Contract
